@@ -1,0 +1,83 @@
+﻿Ticker;Nome;Classe;Mercado;Moeda
+BTC;Bitcoin;Criptomoeda;Cripto;BRL ou USD
+ETH;Ethereum;Criptomoeda;Cripto;BRL ou USD
+USDT;Tether;Criptomoeda;Cripto;BRL ou USD
+BNB;BNB;Criptomoeda;Cripto;BRL ou USD
+SOL;Solana;Criptomoeda;Cripto;BRL ou USD
+XRP;XRP;Criptomoeda;Cripto;BRL ou USD
+USDC;USD Coin;Criptomoeda;Cripto;BRL ou USD
+ADA;Cardano;Criptomoeda;Cripto;BRL ou USD
+DOGE;Dogecoin;Criptomoeda;Cripto;BRL ou USD
+AVAX;Avalanche;Criptomoeda;Cripto;BRL ou USD
+TRX;TRON;Criptomoeda;Cripto;BRL ou USD
+DOT;Polkadot;Criptomoeda;Cripto;BRL ou USD
+LINK;Chainlink;Criptomoeda;Cripto;BRL ou USD
+POL;Polygon;Criptomoeda;Cripto;BRL ou USD
+LTC;Litecoin;Criptomoeda;Cripto;BRL ou USD
+BCH;Bitcoin Cash;Criptomoeda;Cripto;BRL ou USD
+ATOM;Cosmos;Criptomoeda;Cripto;BRL ou USD
+XLM;Stellar;Criptomoeda;Cripto;BRL ou USD
+UNI;Uniswap;Criptomoeda;Cripto;BRL ou USD
+NEAR;NEAR Protocol;Criptomoeda;Cripto;BRL ou USD
+TON;Toncoin;Criptomoeda;Cripto;BRL ou USD
+SHIB;Shiba Inu;Criptomoeda;Cripto;BRL ou USD
+AAVE;Aave;Criptomoeda;Cripto;BRL ou USD
+ETC;Ethereum Classic;Criptomoeda;Cripto;BRL ou USD
+FIL;Filecoin;Criptomoeda;Cripto;BRL ou USD
+ARB;Arbitrum;Criptomoeda;Cripto;BRL ou USD
+OP;Optimism;Criptomoeda;Cripto;BRL ou USD
+APT;Aptos;Criptomoeda;Cripto;BRL ou USD
+ALGO;Algorand;Criptomoeda;Cripto;BRL ou USD
+HBAR;Hedera;Criptomoeda;Cripto;BRL ou USD
+PETR4;Petrobras PN;Ação;B3;BRL
+PETR3;Petrobras ON;Ação;B3;BRL
+VALE3;Vale ON;Ação;B3;BRL
+ITUB4;Itaú Unibanco PN;Ação;B3;BRL
+BBDC4;Bradesco PN;Ação;B3;BRL
+BBAS3;Banco do Brasil ON;Ação;B3;BRL
+ABEV3;Ambev ON;Ação;B3;BRL
+WEGE3;WEG ON;Ação;B3;BRL
+B3SA3;B3 ON;Ação;B3;BRL
+MGLU3;Magazine Luiza ON;Ação;B3;BRL
+RENT3;Localiza ON;Ação;B3;BRL
+ELET3;Eletrobras ON;Ação;B3;BRL
+SUZB3;Suzano ON;Ação;B3;BRL
+ITSA4;Itaúsa PN;Ação;B3;BRL
+JBSS3;JBS ON;Ação;B3;BRL
+GGBR4;Gerdau PN;Ação;B3;BRL
+CSNA3;CSN ON;Ação;B3;BRL
+RADL3;RaiaDrogasil ON;Ação;B3;BRL
+RAIL3;Rumo ON;Ação;B3;BRL
+EQTL3;Equatorial ON;Ação;B3;BRL
+PRIO3;PRIO ON;Ação;B3;BRL
+LREN3;Lojas Renner ON;Ação;B3;BRL
+HAPV3;Hapvida ON;Ação;B3;BRL
+BPAC11;BTG Pactual Unit;Ação;B3;BRL
+SANB11;Santander Brasil Unit;Ação;B3;BRL
+BOVA11;ETF Ibovespa;ETF;B3;BRL
+IVVB11;ETF S&P 500;ETF;B3;BRL
+SMAL11;ETF Small Caps;ETF;B3;BRL
+HASH11;ETF Cripto;ETF;B3;BRL
+GOLD11;ETF Ouro;ETF;B3;BRL
+NASD11;ETF Nasdaq;ETF;B3;BRL
+HGLG11;FII CSHG Logística;FII;B3;BRL
+XPLG11;FII XP Log;FII;B3;BRL
+MXRF11;FII Maxi Renda;FII;B3;BRL
+KNRI11;FII Kinea Renda Imobiliária;FII;B3;BRL
+VISC11;FII Vinci Shopping Centers;FII;B3;BRL
+XPML11;FII XP Malls;FII;B3;BRL
+AAPL;Apple;Ação/ETF;EUA;USD
+MSFT;Microsoft;Ação/ETF;EUA;USD
+NVDA;Nvidia;Ação/ETF;EUA;USD
+AMZN;Amazon;Ação/ETF;EUA;USD
+GOOGL;Alphabet;Ação/ETF;EUA;USD
+META;Meta;Ação/ETF;EUA;USD
+TSLA;Tesla;Ação/ETF;EUA;USD
+SPY;ETF S&P 500 (EUA);Ação/ETF;EUA;USD
+VOO;ETF Vanguard S&P 500;Ação/ETF;EUA;USD
+QQQ;ETF Nasdaq-100;Ação/ETF;EUA;USD
+TESOURO_SELIC;Tesouro Selic;Renda fixa;Brasil;BRL
+TESOURO_IPCA;Tesouro IPCA+;Renda fixa;Brasil;BRL
+CDB;CDB / renda fixa bancária;Renda fixa;Brasil;BRL
+CAIXA_BRL;Caixa em reais;Caixa;—;BRL/USD
+CAIXA_USD;Caixa em dólares;Caixa;—;BRL/USD

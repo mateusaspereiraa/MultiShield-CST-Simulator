@@ -1,0 +1,15 @@
+﻿Tipo;Descricao;Efeito_quantidade;Efeito_caixa;Cuidado
+Compra;Compra de ativo com dinheiro;1;-1;Informe a taxa/corretagem na coluna Taxa. Compra de cripto com outra cripto = Venda de uma + Compra da outra.
+Venda;Venda de ativo por dinheiro;-1;1;Guarde as notas de corretagem: a apuração de ganhos/impostos depende delas.
+Dividendo;Dividendo recebido em dinheiro;0;1;Quantidade = 1, preço = valor recebido.
+JCP;Juros sobre capital próprio (bruto);0;1;"Informe o valor bruto; há retenção na fonte."
+Rendimento FII;Rendimento mensal de fundo imobiliário;0;1;Quantidade = 1, preço = valor recebido.
+Bonificação/Desdobramento;Aumento de quantidade sem custo (split, bonificação);1;0;"Ajusta quantidade; revise o preço médio conforme o comunicado da empresa."
+Grupamento;Redução de quantidade (inplit);-1;0;Ajusta quantidade conforme comunicado da empresa.
+Staking/Recompensa;Cripto recebida por staking ou rendimento;1;0;Preço = cotação no dia do recebimento (relevante para custo e declaração).
+Airdrop;Cripto recebida gratuitamente;1;0;Preço = cotação no dia do recebimento.
+Transferência entrada;Ativo recebido de outra corretora/carteira;1;0;Não é compra. Mantenha o custo original no campo Observações.
+Transferência saída;Ativo enviado para outra corretora/carteira;-1;0;Taxa de rede vai na coluna Taxa.
+Taxa;Custo isolado (rede, custódia, anuidade);0;-1;Quantidade = 1, preço = valor da taxa.
+Aporte;Dinheiro colocado na conta/corretora;0;1;Use o ativo CAIXA_BRL ou CAIXA_USD. Quantidade = 1.
+Saque;Dinheiro retirado da conta/corretora;0;-1;Use o ativo CAIXA_BRL ou CAIXA_USD. Quantidade = 1.
