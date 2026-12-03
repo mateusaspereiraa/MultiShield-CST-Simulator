@@ -1,0 +1,7 @@
+{
+  "name": "multishield-cst-simulator",
+  "version": "1.0.0",
+  "description": "Simulador de investimentos com dinheiro virtual (HTML/CSS/JS puro)",
+  "scripts": { "start": "npx serve . -l 5500" },
+  "private": true
+}
